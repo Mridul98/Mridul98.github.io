@@ -43,6 +43,7 @@
 .job-co span { color: var(--muted); font-weight: 400; }
 .co-logo { flex: none; }
 .co-logo-img { width: 50px; height: auto; }
+.co-logo-opti { width: 96px; display: block; }
 .job-period { font-family: var(--font-mono); font-size: .85rem; font-weight: 500; color: var(--navy); background: var(--bg-alt); padding: 6px 12px; border-radius: 6px; white-space: nowrap; }
 .job-about { color: var(--muted); margin: 14px 0 28px; }
 .cases { display: grid; gap: 24px; }
